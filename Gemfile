@@ -6,8 +6,8 @@ source 'https://rubygems.org'
 ruby file: '.ruby-version'
 
 gem 'atlassian-jwt', '~>0.2.1'
-gem 'aws-sdk-dynamodb', '~>1.182'
-gem 'aws-sdk-s3', '~>1.239'
+gem 'aws-sdk-dynamodb', '~>1.187'
+gem 'aws-sdk-s3', '~>1.246'
 gem 'crack', '~>1.0'
 gem 'faraday', '~>2.15'
 gem 'gitlab', '~>6.1'
@@ -28,12 +28,12 @@ gem 'rack', '~>3.2'
 gem 'rack-test', '~>2.3'
 gem 'rackup', '~>2.3'
 gem 'rake', '~>13.4', require: false
-gem 'rubocop', '~>1.92', require: false
+gem 'rubocop', '~>1.93', require: false
 gem 'rubocop-minitest', '~>0.41', require: false
 gem 'rubocop-performance', '~>1.27', require: false
 gem 'rubocop-rake', '~>0.7', require: false
 gem 'sass', '~>3.7'
-gem 'sentry-ruby', '~>7.2'
+gem 'sentry-ruby', '~>7.3'
 gem 'simplecov', '~>1.3'
 gem 'simplecov-cobertura', '~>4.0'
 gem 'sinatra', '~>4.2'
