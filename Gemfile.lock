@@ -296,7 +296,7 @@ GEM
     veils (0.4.0)
     version_gem (1.1.17)
     webrick (1.9.2)
-    xcop (0.11.2)
+    xcop (0.11.3)
       differ (~> 0.1.2)
       nokogiri (~> 1.8)
       rainbow (~> 3.0)
