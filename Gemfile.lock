@@ -60,7 +60,7 @@ GEM
       bigdecimal
       rexml
     csv (3.3.7)
-    date (3.6.0)
+    date (3.7.0)
     differ (0.1.2)
     drb (2.3.0)
     elapsed (0.3.2)
