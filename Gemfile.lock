@@ -60,7 +60,7 @@ GEM
       bigdecimal
       rexml
     csv (3.3.8)
-    date (3.6.0)
+    date (3.7.0)
     differ (0.1.2)
     drb (2.3.1)
     elapsed (0.3.2)
@@ -85,7 +85,7 @@ GEM
       base58 (>= 0.2)
       base64 (>= 0.2)
       openssl (>= 2.0)
-    haml (7.5.2)
+    haml (7.6.0)
       prism (>= 1.1.0)
       temple (>= 0.8.2)
       thor
